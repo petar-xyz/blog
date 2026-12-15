@@ -1,0 +1,547 @@
+{
+	"version": "https://jsonfeed.org/version/1",
+	"title": "Petar Kashev",
+	"icon": "https://micro.blog/petar/avatar.jpg",
+	"home_page_url": "https://petar.xyz/",
+	"feed_url": "https://petar.xyz/feed.json",
+	"items": [
+		
+			{
+				"id": "http://petar.micro.blog/2026/12/15/the-electronic-frontier-foundation-released.html",
+				
+				"content_html": "<p>The Electronic Frontier Foundation released a <a href=\"https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews\">browser extension</a> that blocks AI overviews on Google and Bing searches.</p>\n",
+				"content_text": "The Electronic Frontier Foundation released a [browser extension](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews) that blocks AI overviews on Google and Bing searches.\n",
+				"date_published": "2026-12-15T05:16:34+02:00",
+				"url": "https://petar.xyz/2026/12/15/the-electronic-frontier-foundation-released.html",
+				"tags": ["privacy"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/11/13/someone-woke-up-a-bitcoin.html",
+				
+				"content_html": "<p>Someone woke up a Bitcoin millionaire today.</p>\n<p>This person moved 100 BTC from two addresses (2 x 50) for the first time in 16 years!</p>\n<p>The coins weren’t acquired from an exchange. The person mined them on their PC in September 2010.</p>\n<img src=\"uploads/2026/d4250d12-92dc-4bcd-a9fa-d3345f8516d9.jpg\" width=\"600\" height=\"234\" alt=\"\">\n",
+				"content_text": "Someone woke up a Bitcoin millionaire today.\n\nThis person moved 100 BTC from two addresses (2 x 50) for the first time in 16 years!\n\nThe coins weren’t acquired from an exchange. The person mined them on their PC in September 2010.\n\n<img src=\"uploads/2026/d4250d12-92dc-4bcd-a9fa-d3345f8516d9.jpg\" width=\"600\" height=\"234\" alt=\"\">\n",
+				"date_published": "2026-11-13T22:34:20+02:00",
+				"url": "https://petar.xyz/2026/11/13/someone-woke-up-a-bitcoin.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/11/10/someone-woke-up-an-ethereum.html",
+				
+				"content_html": "<p>Someone woke up an Ethereum millionaire today.</p>\n<p>This person turned $670 into $4.58M just by holding.</p>\n<img src=\"uploads/2026/e4b31dee-f0c8-435f-8167-b833bc750099.jpg\" width=\"600\" height=\"244\" alt=\"\">\n",
+				"content_text": "Someone woke up an Ethereum millionaire today.\n\nThis person turned $670 into $4.58M just by holding.\n\n<img src=\"uploads/2026/e4b31dee-f0c8-435f-8167-b833bc750099.jpg\" width=\"600\" height=\"244\" alt=\"\">\n",
+				"date_published": "2026-11-10T00:41:43+02:00",
+				"url": "https://petar.xyz/2026/11/10/someone-woke-up-an-ethereum.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/27/this-month-i-began-using.html",
+				
+				"content_html": "<p>This month I began using mobile apps to build new habits. One thing I’ve always wanted to do is read books frequently.</p>\n<p>Now I’m close to make daily reading a new healthy habit in my life. For 3 weeks I already read two books cover to cover.</p>\n<p>I just started a third one.</p>\n<img src=\"uploads/2026/da838b10-2639-4a05-b1cc-b8fcb57c7d1c.jpg\" width=\"600\" height=\"276\" alt=\"\">\n",
+				"content_text": "This month I began using mobile apps to build new habits. One thing I’ve always wanted to do is read books frequently.\n\nNow I’m close to make daily reading a new healthy habit in my life. For 3 weeks I already read two books cover to cover.\n\nI just started a third one.\n\n<img src=\"uploads/2026/da838b10-2639-4a05-b1cc-b8fcb57c7d1c.jpg\" width=\"600\" height=\"276\" alt=\"\">\n",
+				"date_published": "2026-10-27T23:54:54+02:00",
+				"url": "https://petar.xyz/2026/10/27/this-month-i-began-using.html",
+				"tags": ["personal"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/26/i-am-launching-my-substack.html",
+				
+				"content_html": "<p>I am launching my Substack next month. It&rsquo;s free to <a href=\"https://petar.substack.com\">subscribe</a>.</p>\n",
+				"content_text": "I am launching my Substack next month. It's free to [subscribe](https://petar.substack.com).\n",
+				"date_published": "2026-10-26T15:46:45+02:00",
+				"url": "https://petar.xyz/2026/10/26/i-am-launching-my-substack.html",
+				"tags": ["personal"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/24/011250.html",
+				
+				"content_html": "<img src=\"uploads/2026/not-even-trying-to.jpg\" width=\"444\" height=\"156\" alt=\"\">\n",
+				"content_text": "<img src=\"uploads/2026/not-even-trying-to.jpg\" width=\"444\" height=\"156\" alt=\"\">\n",
+				"date_published": "2026-10-24T00:12:50+02:00",
+				"url": "https://petar.xyz/2026/10/24/011250.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/21/on-october-swiss-financial-market.html",
+				
+				"content_html": "<p>On 20 October, Swiss Financial Market Supervisory Authority (FINMA) approved <a href=\"https://www.finma.ch/news/2026/10/20261020-mm-finma-bitcoin-etf/\">Switzerland’s first retail investment fund that invests directly in Bitcoin</a>.</p>\n<p>The fund structure brings custody safeguards, operational-risk controls and clearer disclosure requirements.</p>\n",
+				"content_text": "On 20 October, Swiss Financial Market Supervisory Authority (FINMA) approved [Switzerland’s first retail investment fund that invests directly in Bitcoin](https://www.finma.ch/news/2026/10/20261020-mm-finma-bitcoin-etf/).\n\nThe fund structure brings custody safeguards, operational-risk controls and clearer disclosure requirements.\n",
+				"date_published": "2026-10-21T14:57:21+02:00",
+				"url": "https://petar.xyz/2026/10/21/on-october-swiss-financial-market.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/17/the-future-sound-of-londons.html",
+				
+				"content_html": "<p>The Future Sound Of London’s legendary music piece “<a href=\"https://youtu.be/KD13yD0ew4M\">Papua New Guinea</a>” has just gotten a whole new <a href=\"https://notnottalmud.substack.com/p/why-i-cant-stop-thinking-about-papua\">meaning</a> to me.</p>\n",
+				"content_text": "The Future Sound Of London’s legendary music piece “[Papua New Guinea](https://youtu.be/KD13yD0ew4M)” has just gotten a whole new [meaning](https://notnottalmud.substack.com/p/why-i-cant-stop-thinking-about-papua) to me.\n",
+				"date_published": "2026-10-17T12:27:26+02:00",
+				"url": "https://petar.xyz/2026/10/17/the-future-sound-of-londons.html",
+				"tags": ["music","culture"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/06/i-joined-instagram-in.html",
+				
+				"content_html": "<p>I joined Instagram in 2014.</p>\n<img src=\"uploads/2026/419d89f8-9a88-408f-aef5-0da0023a45b3.jpg\" width=\"600\" height=\"286\" alt=\"\">\n",
+				"content_text": "I joined Instagram in 2014.\n\n<img src=\"uploads/2026/419d89f8-9a88-408f-aef5-0da0023a45b3.jpg\" width=\"600\" height=\"286\" alt=\"\">\n",
+				"date_published": "2026-10-06T20:14:07+02:00",
+				"url": "https://petar.xyz/2026/10/06/i-joined-instagram-in.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/05/bitcoin-miner-bitdeer-sold-all.html",
+				
+				"content_html": "<p>Bitcoin miner Bitdeer sold all 292.3 BTC mined through Oct. 2, leaving no Bitcoin treasury. It will use the proceeds for AI-cloud and power infrastructure.</p>\n<p>The move signals a shift in miner strategy: if others follow, Bitcoin mining capacity could decline as operators prioritize AI.</p>\n",
+				"content_text": "Bitcoin miner Bitdeer sold all 292.3 BTC mined through Oct. 2, leaving no Bitcoin treasury. It will use the proceeds for AI-cloud and power infrastructure.\n\nThe move signals a shift in miner strategy: if others follow, Bitcoin mining capacity could decline as operators prioritize AI.\n",
+				"date_published": "2026-10-05T19:45:32+02:00",
+				"url": "https://petar.xyz/2026/10/05/bitcoin-miner-bitdeer-sold-all.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/02/porsche-is-ending-its-pioners.html",
+				
+				"content_html": "<p>Porsche is ending its PIONΞERS CIRCLE Web3 project and associated community.</p>\n<p>The collection ended up with 2,363 NFTs, rather than the originally planned 7,500. They will remain on Ethereum and stay with their owners, but the official social presence will no longer be maintained.</p>\n<img src=\"uploads/2026/e75c2572-719c-4145-8244-3b0969530f83.jpg\" width=\"600\" height=\"599\" alt=\"\">\n",
+				"content_text": "Porsche is ending its PIONΞERS CIRCLE Web3 project and associated community.\n\nThe collection ended up with 2,363 NFTs, rather than the originally planned 7,500. They will remain on Ethereum and stay with their owners, but the official social presence will no longer be maintained.\n\n<img src=\"uploads/2026/e75c2572-719c-4145-8244-3b0969530f83.jpg\" width=\"600\" height=\"599\" alt=\"\">\n",
+				"date_published": "2026-10-02T12:11:08+02:00",
+				"url": "https://petar.xyz/2026/10/02/porsche-is-ending-its-pioners.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/10/02/bitcoin-hashrate-is-approaching-zhs.html",
+				
+				"content_html": "<p>Bitcoin hashrate is approaching 1 ZH/s again (1 ZH/s equals 1,000 EH/s)</p>\n<p>On September 30, the daily Bitcoin mining power reached about 978 EH/s, up 6.5% from the end of August, while mining difficulty remains below its October 2025 record.</p>\n<img src=\"uploads/2026/cc989a16-be72-4ad0-80ac-a46847a15d37.jpg\" width=\"577\" height=\"600\" alt=\"\">\n",
+				"content_text": "Bitcoin hashrate is approaching 1 ZH/s again (1 ZH/s equals 1,000 EH/s)\n\nOn September 30, the daily Bitcoin mining power reached about 978 EH/s, up 6.5% from the end of August, while mining difficulty remains below its October 2025 record.\n\n<img src=\"uploads/2026/cc989a16-be72-4ad0-80ac-a46847a15d37.jpg\" width=\"577\" height=\"600\" alt=\"\">\n",
+				"date_published": "2026-10-01T23:23:12+02:00",
+				"url": "https://petar.xyz/2026/10/02/bitcoin-hashrate-is-approaching-zhs.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/16/time-travel-is-real-apparently.html",
+				
+				"content_html": "<p><a href=\"https://youtu.be/XWtzLOGkWpM\">Time travel is real</a>, apparently.</p>\n",
+				"content_text": "[Time travel is real](https://youtu.be/XWtzLOGkWpM), apparently.\n",
+				"date_published": "2026-09-16T22:25:44+02:00",
+				"url": "https://petar.xyz/2026/09/16/time-travel-is-real-apparently.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/14/according-to-financial-times-criminal.html",
+				
+				"content_html": "<p>According to Financial Times, criminal groups are increasingly using AI to conduct cryptocurrency scams, impersonation, deepfakes and fraudulent websites.</p>\n<p>Interpol estimates AI-enabled fraud can be 4.5 times more lucrative than traditional fraud.</p>\n",
+				"content_text": "According to Financial Times, criminal groups are increasingly using AI to conduct cryptocurrency scams, impersonation, deepfakes and fraudulent websites.\n\nInterpol estimates AI-enabled fraud can be 4.5 times more lucrative than traditional fraud.\n",
+				"date_published": "2026-09-14T15:26:50+02:00",
+				"url": "https://petar.xyz/2026/09/14/according-to-financial-times-criminal.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/11/anthropic-says-none-of-the.html",
+				
+				"content_html": "<p>Anthropic says none of the identified attempts to make chikungunya virus more dangerous succeeded.</p>\n<p>Should we trust them?</p>\n<img src=\"uploads/2026/ce6e87f1-e741-45aa-a271-6ffe5eff1984.jpg\" width=\"600\" height=\"309\" alt=\"\">\n",
+				"content_text": "Anthropic says none of the identified attempts to make chikungunya virus more dangerous succeeded.\n\nShould we trust them?\n\n<img src=\"uploads/2026/ce6e87f1-e741-45aa-a271-6ffe5eff1984.jpg\" width=\"600\" height=\"309\" alt=\"\">\n",
+				"date_published": "2026-09-11T15:52:14+02:00",
+				"url": "https://petar.xyz/2026/09/11/anthropic-says-none-of-the.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/10/nft-sales-rose-over-a.html",
+				
+				"content_html": "<p>NFT sales rose 55.6% over a recent seven-day period with an increase in buyer addresses - up about 20%.</p>\n<p>However, transaction counts declined by about 15% during the same period, meaning the larger sales total does not necessarily represent a broad resurgence in activity.</p>\n<img src=\"uploads/2026/b2d9269a-3354-4248-9b12-bb7417271f6f.jpg\" width=\"600\" height=\"347\" alt=\"\">\n",
+				"content_text": "NFT sales rose 55.6% over a recent seven-day period with an increase in buyer addresses - up about 20%.\n\nHowever, transaction counts declined by about 15% during the same period, meaning the larger sales total does not necessarily represent a broad resurgence in activity.\n\n<img src=\"uploads/2026/b2d9269a-3354-4248-9b12-bb7417271f6f.jpg\" width=\"600\" height=\"347\" alt=\"\">\n",
+				"date_published": "2026-09-10T15:29:02+02:00",
+				"url": "https://petar.xyz/2026/09/10/nft-sales-rose-over-a.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/09/hot-take-the-physical-collectibles.html",
+				
+				"content_html": "<p>Hot take: The physical collectibles do not need blockchain technology.</p>\n<p>Unless the onchain component provides meaningful provenance, custody or transfer advantages, the blockchain layer risks becoming an unnecessary wrapper around an established collecting business.</p>\n",
+				"content_text": "Hot take: The physical collectibles do not need blockchain technology.\n\nUnless the onchain component provides meaningful provenance, custody or transfer advantages, the blockchain layer risks becoming an unnecessary wrapper around an established collecting business.\n",
+				"date_published": "2026-09-08T23:31:29+02:00",
+				"url": "https://petar.xyz/2026/09/09/hot-take-the-physical-collectibles.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/07/selfcustody-does-not-eliminate-offchain.html",
+				
+				"content_html": "<p>Self-custody does not eliminate off-chain security risks.</p>\n<p>More troublingly, Trezor says it had received assurances that the older data had been deleted when it had not been.</p>\n<img src=\"uploads/2026/2eb0d239-be0b-4af2-afbe-3500714ed3b4.jpg\" width=\"600\" height=\"293\" alt=\"\">\n",
+				"content_text": "Self-custody does not eliminate off-chain security risks.\n\nMore troublingly, Trezor says it had received assurances that the older data had been deleted when it had not been.\n\n<img src=\"uploads/2026/2eb0d239-be0b-4af2-afbe-3500714ed3b4.jpg\" width=\"600\" height=\"293\" alt=\"\">\n",
+				"date_published": "2026-09-07T11:36:10+02:00",
+				"url": "https://petar.xyz/2026/09/07/selfcustody-does-not-eliminate-offchain.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/09/02/bitcoin-network-hashrate-remains-below.html",
+				
+				"content_html": "<p>Bitcoin network hashrate remains below its October 2025 peak.</p>\n<p>That means 316 days without a new record - the longest such drought in roughly a decade.</p>\n<p>A major reason for this unusual dynamic is the redirection of Bitcoin miners toward AI and high-performance computing.</p>\n<img src=\"uploads/2026/782a1590-873f-499a-a2cd-278d3a779f7d.jpg\" width=\"549\" height=\"600\" alt=\"\">\n",
+				"content_text": "Bitcoin network hashrate remains below its October 2025 peak.\n\nThat means 316 days without a new record - the longest such drought in roughly a decade.\n\nA major reason for this unusual dynamic is the redirection of Bitcoin miners toward AI and high-performance computing.\n\n<img src=\"uploads/2026/782a1590-873f-499a-a2cd-278d3a779f7d.jpg\" width=\"549\" height=\"600\" alt=\"\">\n",
+				"date_published": "2026-09-02T15:21:03+02:00",
+				"url": "https://petar.xyz/2026/09/02/bitcoin-network-hashrate-remains-below.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/22/european-equities-are-near-record.html",
+				
+				"content_html": "<p>European equities are near record highs despite the Iran war and higher energy prices.</p>\n<p>The STOXX 600 has attracted $2.44B of inflows. Companies are expected to report 24.1% year-on-year earnings growth for Q2 - the strongest rate in almost four years.</p>\n<p>Is Europe back?</p>\n<img src=\"uploads/2026/236cdd1b5e.jpg\" width=\"600\" height=\"355\" alt=\"\">\n",
+				"content_text": "European equities are near record highs despite the Iran war and higher energy prices.\n\nThe STOXX 600 has attracted $2.44B of inflows. Companies are expected to report 24.1% year-on-year earnings growth for Q2 - the strongest rate in almost four years.\n\nIs Europe back?\n\n<img src=\"uploads/2026/236cdd1b5e.jpg\" width=\"600\" height=\"355\" alt=\"\">\n",
+				"date_published": "2026-08-22T15:33:45+02:00",
+				"url": "https://petar.xyz/2026/08/22/european-equities-are-near-record.html",
+				"tags": ["europe"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/21/openai-slows-its-own-capabilitydevelopment.html",
+				
+				"content_html": "<p>OpenAI slows its own capability-development process in response to evidence that its models can behave in ways its existing controls did not adequately anticipate.</p>\n<img src=\"uploads/2026/7d325ab5e6.png\" width=\"600\" height=\"332\" alt=\"\">\n",
+				"content_text": "OpenAI slows its own capability-development process in response to evidence that its models can behave in ways its existing controls did not adequately anticipate.\n\n<img src=\"uploads/2026/7d325ab5e6.png\" width=\"600\" height=\"332\" alt=\"\">\n",
+				"date_published": "2026-08-21T19:06:16+02:00",
+				"url": "https://petar.xyz/2026/08/21/openai-slows-its-own-capabilitydevelopment.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/21/rwa-deposits-inside-defi-protocols.html",
+				
+				"content_html": "<p>RWA deposits inside DeFi protocols grew sixfold in one year!</p>\n<img src=\"uploads/2026/fd5a99d962.jpg\" width=\"600\" height=\"400\" alt=\"\">\n",
+				"content_text": "RWA deposits inside DeFi protocols grew sixfold in one year!\n\n<img src=\"uploads/2026/fd5a99d962.jpg\" width=\"600\" height=\"400\" alt=\"\">\n",
+				"date_published": "2026-08-21T02:14:04+02:00",
+				"url": "https://petar.xyz/2026/08/21/rwa-deposits-inside-defi-protocols.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/19/the-amount-of-tokenized-realworld.html",
+				
+				"content_html": "<p>The amount of tokenized real-world assets actively deposited into DeFi protocols reached $7.4 billion in Q2 2026.</p>\n<p>RWAs are gaining share of DeFi activity even as the broader DeFi ecosystem contracts.</p>\n<img src=\"uploads/2026/ade468559b.jpg\" width=\"532\" height=\"600\" alt=\"\">\n",
+				"content_text": "The amount of tokenized real-world assets actively deposited into DeFi protocols reached $7.4 billion in Q2 2026.\n\nRWAs are gaining share of DeFi activity even as the broader DeFi ecosystem contracts.\n\n<img src=\"uploads/2026/ade468559b.jpg\" width=\"532\" height=\"600\" alt=\"\">\n",
+				"date_published": "2026-08-19T12:09:18+02:00",
+				"url": "https://petar.xyz/2026/08/19/the-amount-of-tokenized-realworld.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/14/a-growing-amount-of-onchain.html",
+				
+				"content_html": "<p>A growing amount of onchain activity is moving toward tokenized traditional assets such as U.S. Treasuries.</p>\n<p>Could tokenization be DeFi’s route into mainstream finance?</p>\n<img src=\"uploads/2026/dc12fae72b.jpg\" width=\"600\" height=\"291\" alt=\"\">\n",
+				"content_text": "A growing amount of onchain activity is moving toward tokenized traditional assets such as U.S. Treasuries.\n\nCould tokenization be DeFi’s route into mainstream finance?\n\n<img src=\"uploads/2026/dc12fae72b.jpg\" width=\"600\" height=\"291\" alt=\"\">\n",
+				"date_published": "2026-08-14T20:55:56+02:00",
+				"url": "https://petar.xyz/2026/08/14/a-growing-amount-of-onchain.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/14/apple-has-developed-a-proprietary.html",
+				
+				"content_html": "<p>Apple has developed a proprietary large language model specifically for the Chinese market, with Alibaba supporting its training.</p>\n<p>The company has reportedly received regulatory approval to deploy Apple Intelligence in mainland China, using Alibaba’s Qwen model alongside technology from Baidu.</p>\n<img src=\"uploads/2026/96a6ca2842.jpg\" width=\"600\" height=\"387\" alt=\"\">\n",
+				"content_text": "Apple has developed a proprietary large language model specifically for the Chinese market, with Alibaba supporting its training.\n\nThe company has reportedly received regulatory approval to deploy Apple Intelligence in mainland China, using Alibaba’s Qwen model alongside technology from Baidu.\n\n\n<img src=\"uploads/2026/96a6ca2842.jpg\" width=\"600\" height=\"387\" alt=\"\">\n",
+				"date_published": "2026-08-14T08:26:18+02:00",
+				"url": "https://petar.xyz/2026/08/14/apple-has-developed-a-proprietary.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/13/taiwan-says-its-government-agencies.html",
+				
+				"content_html": "<p>Taiwan says its government agencies were targeted in July by a sophisticated campaign combining human operators with AI agents.</p>\n<p>The Financial Times reports that researchers identified as many as 8 autonomous agents operating against 21 Taiwanese government systems.</p>\n<img src=\"uploads/2026/60eec2a5b2.jpg\" width=\"600\" height=\"378\" alt=\"\">\n",
+				"content_text": "Taiwan says its government agencies were targeted in July by a sophisticated campaign combining human operators with AI agents.\n\nThe Financial Times reports that researchers identified as many as 8 autonomous agents operating against 21 Taiwanese government systems.\n\n<img src=\"uploads/2026/60eec2a5b2.jpg\" width=\"600\" height=\"378\" alt=\"\">\n",
+				"date_published": "2026-08-13T07:42:58+02:00",
+				"url": "https://petar.xyz/2026/08/13/taiwan-says-its-government-agencies.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/03/someone-woke-up-a-bitcoin.html",
+				
+				"content_html": "<p>Someone woke up a Bitcoin millionaire today</p>\n<img src=\"uploads/2026/1ba6902b84.jpg\" width=\"600\" height=\"192\" alt=\"\">\n",
+				"content_text": "Someone woke up a Bitcoin millionaire today\n\n<img src=\"uploads/2026/1ba6902b84.jpg\" width=\"600\" height=\"192\" alt=\"\">\n",
+				"date_published": "2026-08-03T16:04:49+02:00",
+				"url": "https://petar.xyz/2026/08/03/someone-woke-up-a-bitcoin.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/08/01/memento-mori.html",
+				
+				"content_html": "<p>Memento mori</p>\n<img src=\"uploads/2026/21dcbc36cf.jpg\" width=\"600\" height=\"439\" alt=\"\">\n",
+				"content_text": "Memento mori\n\n<img src=\"uploads/2026/21dcbc36cf.jpg\" width=\"600\" height=\"439\" alt=\"\">\n",
+				"date_published": "2026-08-01T00:07:22+02:00",
+				"url": "https://petar.xyz/2026/08/01/memento-mori.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/07/27/the-best-crypto-story.html",
+				
+				"content_html": "<p>The best crypto story</p>\n<img src=\"uploads/2026/b9941e60b7.jpg\" width=\"600\" height=\"191\" alt=\"\">\n",
+				"content_text": "The best crypto story\n\n<img src=\"uploads/2026/b9941e60b7.jpg\" width=\"600\" height=\"191\" alt=\"\">\n",
+				"date_published": "2026-07-27T20:53:50+02:00",
+				"url": "https://petar.xyz/2026/07/27/the-best-crypto-story.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/05/30/this-michael-jackson-story-is.html",
+				
+				"content_html": "<p>This <a href=\"https://rumble.com/v7ak7h0-the-most-disturbing-michael-jackson-story-you-never-heard.html\">Michael Jackson story</a> is bad</p>\n",
+				"content_text": "This [Michael Jackson story](https://rumble.com/v7ak7h0-the-most-disturbing-michael-jackson-story-you-never-heard.html) is bad\n",
+				"date_published": "2026-05-30T21:41:05+02:00",
+				"url": "https://petar.xyz/2026/05/30/this-michael-jackson-story-is.html",
+				"tags": ["music"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/04/23/i-ragequit-crypto.html",
+				
+				"content_html": "<p>I ragequit <a href=\"https://x.com/kashev/status/2047062268559393126\">crypto</a></p>\n",
+				"content_text": "I ragequit [crypto](https://x.com/kashev/status/2047062268559393126)\n",
+				"date_published": "2026-04-23T00:50:41+02:00",
+				"url": "https://petar.xyz/2026/04/23/i-ragequit-crypto.html",
+				"tags": ["crypto"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/04/10/i-am-satoshi-you-are.html",
+				
+				"content_html": "<p>I am Satoshi</p>\n<p>You are Satoshi</p>\n<p><a href=\"https://murmurationstwo.substack.com/p/if-satoshi-is-still-alive-they-must\">We are Satoshi</a></p>\n",
+				"content_text": "I am Satoshi\n\nYou are Satoshi\n\n[We are Satoshi](https://murmurationstwo.substack.com/p/if-satoshi-is-still-alive-they-must)\n",
+				"date_published": "2026-04-10T17:33:53+02:00",
+				"url": "https://petar.xyz/2026/04/10/i-am-satoshi-you-are.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/03/21/not-all-ai-agents-are.html",
+				
+				"content_html": "<p>Not all <a href=\"https://medium.com/@kombib/ai-model-decision-matrix-d4b0c922c68c\">AI agents</a> are created equal</p>\n",
+				"content_text": "Not all [AI agents](https://medium.com/@kombib/ai-model-decision-matrix-d4b0c922c68c) are created equal\n",
+				"date_published": "2026-03-21T01:20:04+02:00",
+				"url": "https://petar.xyz/2026/03/21/not-all-ai-agents-are.html",
+				"tags": ["ai"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/03/05/061500.html",
+				
+				"content_html": "<img src=\"uploads/2026/98b78d727c.jpg\">\n",
+				"content_text": "<img src=\"uploads/2026/98b78d727c.jpg\">\n",
+				"date_published": "2026-03-05T05:15:00+02:00",
+				"url": "https://petar.xyz/2026/03/05/061500.html",
+				"tags": ["culture"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/03/04/in-the-united-nations-celebrated.html",
+				
+				"content_html": "<blockquote>\n<p>In 1975, the United Nations celebrated International Women’s Day for the first time, formally recognising 8 March as an annual date through a resolution later on, in 1977.</p>\n</blockquote>\n<p>A brief <a href=\"https://theleftberlin.com/8-march-womens-day-history/\">history of Women&rsquo;s Day</a></p>\n",
+				"content_text": "> In 1975, the United Nations celebrated International Women’s Day for the first time, formally recognising 8 March as an annual date through a resolution later on, in 1977.\n\nA brief [history of Women's Day](https://theleftberlin.com/8-march-womens-day-history/)\n",
+				"date_published": "2026-03-04T20:58:00+02:00",
+				"url": "https://petar.xyz/2026/03/04/in-the-united-nations-celebrated.html",
+				"tags": ["culture"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/02/16/045600.html",
+				
+				"content_html": "<img src=\"uploads/2026/image.jpg\">\n",
+				"content_text": "<img src=\"uploads/2026/image.jpg\">\n",
+				"date_published": "2026-02-16T03:56:00+02:00",
+				"url": "https://petar.xyz/2026/02/16/045600.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/01/29/what-is-the-matrix.html",
+				
+				"content_html": "<p>What is <a href=\"https://youtu.be/5KfpnuHzftk\">The Matrix</a></p>\n",
+				"content_text": "What is [The Matrix](https://youtu.be/5KfpnuHzftk)\n",
+				"date_published": "2026-01-29T01:36:51+02:00",
+				"url": "https://petar.xyz/2026/01/29/what-is-the-matrix.html",
+				"tags": ["culture"]
+			},
+			{
+				"id": "http://petar.micro.blog/2026/01/06/if-you-are-out-of.html",
+				
+				"content_html": "<blockquote>\n<p>If you are out of ideas, go for a walk. A good walk empties the mind - and then refills it with new stuff.</p>\n</blockquote>\n<p>Tim Ferriss sent his first 2026 newsletter with his favorite life advice for the year ahead. I felt a strong connection to <a href=\"https://kk.org/thetechnium/101-additional-advices/\">Kevin Kelly</a>&rsquo;s writing</p>\n<p>Tim thinks Kevin is one of the most interesting men in the world. I couldn&rsquo;t agree more</p>\n",
+				"content_text": "> If you are out of ideas, go for a walk. A good walk empties the mind - and then refills it with new stuff.\n\nTim Ferriss sent his first 2026 newsletter with his favorite life advice for the year ahead. I felt a strong connection to [Kevin Kelly](https://kk.org/thetechnium/101-additional-advices/)'s writing\n\nTim thinks Kevin is one of the most interesting men in the world. I couldn't agree more\n",
+				"date_published": "2026-01-06T22:04:00+02:00",
+				"url": "https://petar.xyz/2026/01/06/if-you-are-out-of.html",
+				"tags": ["misc"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/11/23/paul-mccartney-is-releasing-a.html",
+				
+				"content_html": "<p>Paul McCartney is releasing a new <a href=\"https://www.honest-broker.com/p/paul-mccartney-invents-a-new-kind\">silent track</a> as a protest against AI, with all proceeds going to the non-profit organization Help Musicians</p>\n<p>The protest is part of a larger movement by creators fighting for their livelihoods and IP rights against the use of AI in the entertainment industry</p>\n",
+				"content_text": "Paul McCartney is releasing a new [silent track](https://www.honest-broker.com/p/paul-mccartney-invents-a-new-kind) as a protest against AI, with all proceeds going to the non-profit organization Help Musicians\n\nThe protest is part of a larger movement by creators fighting for their livelihoods and IP rights against the use of AI in the entertainment industry\n",
+				"date_published": "2025-11-23T03:05:00+02:00",
+				"url": "https://petar.xyz/2025/11/23/paul-mccartney-is-releasing-a.html",
+				"tags": ["music"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/11/22/today-i-received-my-last.html",
+				
+				"content_html": "<p>Today, I received my last name as a <a href=\"https://x.com/kashev\">handle on X</a></p>\n<p>The process of getting it took a month, which is insanely slow! At some point, I thought the X team ghosted my request for this handle</p>\n<p>Thankfully, they didn&rsquo;t</p>\n<p>Also, I didn&rsquo;t pay anything to X for this transfer</p>\n<p>Next target is my <a href=\"https://x.com/petar\">first name</a></p>\n<img src=\"uploads/2025/g6tyvqgwaaa6azn.jpg\" width=\"600\" height=\"300\" alt=\"\">\n",
+				"content_text": "Today, I received my last name as a [handle on X](https://x.com/kashev)\n\nThe process of getting it took a month, which is insanely slow! At some point, I thought the X team ghosted my request for this handle\n\nThankfully, they didn't\n\nAlso, I didn't pay anything to X for this transfer\n\nNext target is my [first name](https://x.com/petar)\n\n<img src=\"uploads/2025/g6tyvqgwaaa6azn.jpg\" width=\"600\" height=\"300\" alt=\"\">\n",
+				"date_published": "2025-11-22T01:48:04+02:00",
+				"url": "https://petar.xyz/2025/11/22/today-i-received-my-last.html",
+				"tags": ["identity"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/11/12/yesterday-i-got-access-to.html",
+				
+				"content_html": "<p>Yesterday, I got access to the <a href=\"https://handles.x.com/\">Handle Marketplace</a> on X and immediately requested <code>@petar</code>. The <a href=\"https://x.com/petar\">account</a> was created in December 2006 but nothing has ever been published on it</p>\n<p>Fingers crossed the X team will give this handle to me</p>\n<img src=\"uploads/2025/g5gt4ptxoaaj5qx.jpg\" width=\"600\" height=\"209\" alt=\"\">\n",
+				"content_text": "Yesterday, I got access to the [Handle Marketplace](https://handles.x.com/) on X and immediately requested `@petar`. The [account](https://x.com/petar) was created in December 2006 but nothing has ever been published on it\n\nFingers crossed the X team will give this handle to me\n\n<img src=\"uploads/2025/g5gt4ptxoaaj5qx.jpg\" width=\"600\" height=\"209\" alt=\"\">\n",
+				"date_published": "2025-11-12T15:54:40+02:00",
+				"url": "https://petar.xyz/2025/11/12/yesterday-i-got-access-to.html",
+				"tags": ["identity"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/11/04/grok-estimates-the-value-of.html",
+				
+				"content_html": "<p>Grok estimates the value of <code>petar</code> to be between $10,000 and $50,000, considering its handle age, inactivity, and status as a common first name (a Slavic variant of Peter) with potentially moderate global demand</p>\n<p>I hope Grok is wrong</p>\n<img src=\"uploads/2025/screenshot-2025-11-03-at-14.49.05.png\" width=\"600\" height=\"248\" alt=\"\">\n",
+				"content_text": "Grok estimates the value of `petar` to be between $10,000 and $50,000, considering its handle age, inactivity, and status as a common first name (a Slavic variant of Peter) with potentially moderate global demand\n\nI hope Grok is wrong\n\n<img src=\"uploads/2025/screenshot-2025-11-03-at-14.49.05.png\" width=\"600\" height=\"248\" alt=\"\">\n",
+				"date_published": "2025-11-04T17:35:08+02:00",
+				"url": "https://petar.xyz/2025/11/04/grok-estimates-the-value-of.html",
+				"tags": ["identity"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/11/01/a-brilliant-video-essay-on.html",
+				
+				"content_html": "<p>A brilliant <a href=\"https://nebula.tv/videos/polyphonic-nirvanas-spookiest-song/\">video essay</a> on Nirvana&rsquo;s cover of a mysterious song</p>\n",
+				"content_text": "A brilliant [video essay](https://nebula.tv/videos/polyphonic-nirvanas-spookiest-song/) on Nirvana's cover of a mysterious song\n",
+				"date_published": "2025-11-01T12:42:16+02:00",
+				"url": "https://petar.xyz/2025/11/01/a-brilliant-video-essay-on.html",
+				"tags": ["music"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/10/20/x-launches-handle-marketplace-an.html",
+				
+				"content_html": "<p>X launches <a href=\"https://handles.x.com/\">Handle Marketplace</a> - an industry-first solution to redistribute handles that are no longer in use</p>\n<p>I&rsquo;ve been waiting for something like this for a long time. The <a href=\"https://x.com/petar\">petar handle on X</a> has been dormant since December 2006. I may finally be able to claim it</p>\n",
+				"content_text": "X launches [Handle Marketplace](https://handles.x.com/) - an industry-first solution to redistribute handles that are no longer in use\n\nI've been waiting for something like this for a long time. The [petar handle on X](https://x.com/petar) has been dormant since December 2006. I may finally be able to claim it\n",
+				"date_published": "2025-10-20T14:05:35+02:00",
+				"url": "https://petar.xyz/2025/10/20/x-launches-handle-marketplace-an.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/09/07/the-prosperous-comfortable-lives-of.html",
+				
+				"content_html": "<blockquote>\n<p>The prosperous, comfortable lives of Singaporeans comes from subsidy by the state, and yet this prosperity is more of a socialist prosperity, which is distributed in service of social outcomes, rather than a prosperity that is generated through the +EV effort of Singaporeans creating economic value.</p>\n</blockquote>\n<p>A fascinating insight into <a href=\"https://x.com/0xRyze/status/1963290864241054053\">life in Singapore</a></p>\n",
+				"content_text": "> The prosperous, comfortable lives of Singaporeans comes from subsidy by the state, and yet this prosperity is more of a socialist prosperity, which is distributed in service of social outcomes, rather than a prosperity that is generated through the +EV effort of Singaporeans creating economic value.\n\nA fascinating insight into [life in Singapore](https://x.com/0xRyze/status/1963290864241054053)\n",
+				"date_published": "2025-09-07T18:48:04+02:00",
+				"url": "https://petar.xyz/2025/09/07/the-prosperous-comfortable-lives-of.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/09/02/a-study-found-that-developers.html",
+				
+				"content_html": "<blockquote>\n<p>A study found that developers using AI tools actually took nearly a fifth longer to complete tasks, highlighting the need for careful evaluation of AI&rsquo;s role in coding.</p>\n</blockquote>\n<p><a href=\"https://www.ft.com/content/5b3d410a-6e02-41ad-9e0a-c2e4d672ca00\">The perils of vibe coding</a></p>\n",
+				"content_text": "> A study found that developers using AI tools actually took nearly a fifth longer to complete tasks, highlighting the need for careful evaluation of AI's role in coding.\n\n[The perils of vibe coding](https://www.ft.com/content/5b3d410a-6e02-41ad-9e0a-c2e4d672ca00)\n",
+				"date_published": "2025-09-02T13:07:35+02:00",
+				"url": "https://petar.xyz/2025/09/02/a-study-found-that-developers.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/08/09/ai-doesnt-take-your-job.html",
+				
+				"content_html": "<blockquote>\n<p>AI doesn’t take your job, it lets you do any job.</p>\n</blockquote>\n<p>A very good post by Balaji Srinivasan on <a href=\"https://balajis.com/p/ai-is-polytheistic-not-monotheistic\">the current state of AI</a></p>\n",
+				"content_text": "> AI doesn’t take your job, it lets you do any job.\n\nA very good post by Balaji Srinivasan on [the current state of AI](https://balajis.com/p/ai-is-polytheistic-not-monotheistic)\n",
+				"date_published": "2025-08-09T17:49:26+02:00",
+				"url": "https://petar.xyz/2025/08/09/ai-doesnt-take-your-job.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/08/06/the-development-of-quantum-computing.html",
+				
+				"content_html": "<blockquote>\n<p>The development of quantum computing is hindered by three major challenges: decoherence time, gate fidelity, and error correction, each requiring a Manhattan project-level effort to overcome.</p>\n</blockquote>\n<p><a href=\"https://mattdf.xyz/why-quantum-computing-will-take-another-50-years\">Why Quantum Computing will take another 50 years</a></p>\n",
+				"content_text": "> The development of quantum computing is hindered by three major challenges: decoherence time, gate fidelity, and error correction, each requiring a Manhattan project-level effort to overcome.\n\n[Why Quantum Computing will take another 50 years](https://mattdf.xyz/why-quantum-computing-will-take-another-50-years)\n",
+				"date_published": "2025-08-06T15:45:57+02:00",
+				"url": "https://petar.xyz/2025/08/06/the-development-of-quantum-computing.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/07/28/i-just-did-a-funny.html",
+				
+				"content_html": "<p>I just did a funny <a href=\"https://www.cryptopersonality.xyz/\">crypto personality</a> test and&hellip; I&rsquo;m in my lane, focused, flourishing</p>\n<img src=\"uploads/2025/gw-eflbxkaa0-ww.jpg\" width=\"355\" height=\"600\" alt=\"\">\n",
+				"content_text": "I just did a funny [crypto personality](https://www.cryptopersonality.xyz/) test and... I'm in my lane, focused, flourishing\n\n\n<img src=\"uploads/2025/gw-eflbxkaa0-ww.jpg\" width=\"355\" height=\"600\" alt=\"\">\n",
+				"date_published": "2025-07-28T22:09:05+02:00",
+				"url": "https://petar.xyz/2025/07/28/i-just-did-a-funny.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/07/14/the-recent-breakout-can-be.html",
+				
+				"content_html": "<blockquote>\n<p>The recent breakout can be attributed to a combination of factors, including significant inflows to Bitcoin ETFs, option expirations, and short sellers getting liquidated.</p>\n</blockquote>\n<p><a href=\"https://pomp.substack.com/p/why-is-bitcoin-going-higher-so-quickly\">Why is Bitcoin going higher so quickly</a> and why <a href=\"https://www.openingbelldailynews.com/p/bitcoin-outlook-stock-market-investors-sp500-wall-street-btc-crypto-trump\">no one&rsquo;s paying attention</a></p>\n",
+				"content_text": "> The recent breakout can be attributed to a combination of factors, including significant inflows to Bitcoin ETFs, option expirations, and short sellers getting liquidated.\n\n[Why is Bitcoin going higher so quickly](https://pomp.substack.com/p/why-is-bitcoin-going-higher-so-quickly) and why [no one's paying attention](https://www.openingbelldailynews.com/p/bitcoin-outlook-stock-market-investors-sp500-wall-street-btc-crypto-trump)\n",
+				"date_published": "2025-07-14T17:17:55+02:00",
+				"url": "https://petar.xyz/2025/07/14/the-recent-breakout-can-be.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/07/13/when-in-doubt-go-for.html",
+				
+				"content_html": "<p><a href=\"https://fabiansjournal.bearblog.dev/when-in-doubt-go-for-a-walk/\">When in doubt, go for a walk</a></p>\n<p>It just works</p>\n",
+				"content_text": "[When in doubt, go for a walk](https://fabiansjournal.bearblog.dev/when-in-doubt-go-for-a-walk/)\n\nIt just works\n",
+				"date_published": "2025-07-13T20:21:10+02:00",
+				"url": "https://petar.xyz/2025/07/13/when-in-doubt-go-for.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/07/13/according-to-philosopher-byungchul-han.html",
+				
+				"content_html": "<blockquote>\n<p>According to philosopher Byung-Chul Han, this culture of constant connectivity turns intimacy into emotional labor, where replying to messages becomes a performance of care and kindness, and not replying is seen as a moral failure.</p>\n</blockquote>\n<p><a href=\"https://www.theguardian.com/commentisfree/2025/jul/01/im-not-ignoring-your-message-im-overwhelmed-by-the-tyranny-of-being-reachable\">I&rsquo;m not ignoring your message</a></p>\n",
+				"content_text": "> According to philosopher Byung-Chul Han, this culture of constant connectivity turns intimacy into emotional labor, where replying to messages becomes a performance of care and kindness, and not replying is seen as a moral failure.\n\n[I'm not ignoring your message](https://www.theguardian.com/commentisfree/2025/jul/01/im-not-ignoring-your-message-im-overwhelmed-by-the-tyranny-of-being-reachable)\n",
+				"date_published": "2025-07-13T18:36:02+02:00",
+				"url": "https://petar.xyz/2025/07/13/according-to-philosopher-byungchul-han.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/06/30/there-is-a-tradeoff-between.html",
+				
+				"content_html": "<blockquote>\n<p>There is a tradeoff between user-friendliness and power, with agents like Claude Code and Codex being more versatile but requiring more technical expertise, while &lsquo;vibe coding&rsquo; platforms like Bolt and Lovable are more accessible but struggle with complex tasks.</p>\n</blockquote>\n<p><a href=\"https://www.understandingai.org/p/what-i-learned-trying-seven-coding\">What I learned trying seven coding agents</a></p>\n",
+				"content_text": "> There is a tradeoff between user-friendliness and power, with agents like Claude Code and Codex being more versatile but requiring more technical expertise, while 'vibe coding' platforms like Bolt and Lovable are more accessible but struggle with complex tasks.\r\n\r\n[What I learned trying seven coding agents](https://www.understandingai.org/p/what-i-learned-trying-seven-coding)\n",
+				"date_published": "2025-06-30T16:57:05+02:00",
+				"url": "https://petar.xyz/2025/06/30/there-is-a-tradeoff-between.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/06/18/hot-take-crypto-is-a.html",
+				
+				"content_html": "<p>Hot take:</p>\n<p>Crypto is a <a href=\"https://youtu.be/d_oLziAyN_o?si=Q78kMiToa3g94jVT\">joke</a></p>\n",
+				"content_text": "Hot take:\r\n\r\nCrypto is a [joke](https://youtu.be/d_oLziAyN_o?si=Q78kMiToa3g94jVT)\n",
+				"date_published": "2025-06-18T12:15:18+02:00",
+				"url": "https://petar.xyz/2025/06/18/hot-take-crypto-is-a.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/06/14/i-like-pavel-durov-and.html",
+				
+				"content_html": "<p>I like Pavel Durov and I’m happy he is <a href=\"https://rumble.com/v6uj4t7-pavel-durov-speaks-out-for-the-first-time-since-his-politically-motivated-a.html\">free</a></p>\n",
+				"content_text": "I like Pavel Durov and I’m happy he is [free](https://rumble.com/v6uj4t7-pavel-durov-speaks-out-for-the-first-time-since-his-politically-motivated-a.html)\n",
+				"date_published": "2025-06-14T09:30:27+02:00",
+				"url": "https://petar.xyz/2025/06/14/i-like-pavel-durov-and.html"
+			},
+			{
+				"id": "http://petar.micro.blog/2025/05/16/humanity-protocol-prove-youre-human.html",
+				"title": "Humanity Protocol: Prove You're Human, Own Your Identity",
+				"content_html": "<p>Imagine a world where you can prove you&rsquo;re a real person online without sharing your private info - like your name, address, or ID. <a href=\"https://www.humanity.org/\">Humanity Protocol</a> is a new kind of digital ID system that does precisely that. It uses a simple palm scan on your smartphone to create a unique, secure &lsquo;Human ID&rsquo; that proves you&rsquo;re human, not a bot or a scammer, while keeping your personal details private.</p>\n<p>Humanity Protocol is a decentralized, privacy-focused digital identity verification system built on a layer-2 blockchain, primarily using zero-knowledge proofs (ZKPs) and palm recognition technology to establish Proof of Humanity (PoH).</p>\n<p>Users scan their palm to create a unique &lsquo;Human ID,&rsquo; a self-sovereign identity (SSI) that allows secure, private access to Web3 applications and services while maintaining control over their data. The protocol employs a Proof-of-Humanity consensus mechanism, ensuring Sybil resistance and enabling verifiable credentials for things like age, education, or financial identity.</p>\n<p>Humanity Protocol addresses several key problems in the digital and Web3 ecosystems:</p>\n<ol>\n<li><strong>Bot and Sybil Attacks</strong> - Humanity Protocol verifies users as real humans using palm recognition and zero-knowledge proofs, preventing bots and duplicate identities from infiltrating platforms, which is critical for fair governance and airdrops</li>\n<li><strong>Privacy Loss in Identity Verification</strong> - Traditional KYC processes often require sharing sensitive personal data, risking leaks or misuse. Humanity Protocol’s self-sovereign identity (SSI) model ensures users control their data, sharing only necessary credentials privately via ZKPs</li>\n<li><strong>Online Fraud and Trust Issues</strong> - By providing a secure, verifiable Proof of Humanity (PoH), Humanity Protocol reduces fraud in digital interactions, enabling trusted access to services like DeFi, social platforms, or marketplaces without compromising user anonymity</li>\n<li><strong>Centralized Identity Control</strong> - Centralized systems often lock users into proprietary identity frameworks. Humanity Protocol’s decentralized approach gives users ownership of their digital identity, usable across Web3 applications without reliance on a single authority</li>\n<li><strong>Accessibility and Inclusion</strong> - Humanity Protocol tackles barriers to digital access by offering a low-cost, smartphone-based verification method (palm scanning), making it easier for underbanked or unverified populations to participate in Web3 and access services like financial tools or tokenized assets</li>\n</ol>\n<p>Humanity Protocol&rsquo;s decentralized identity verification system, leveraging palm recognition and zero-knowledge proofs (ZKPs), enables a range of use cases in Web3 and beyond. Here are some of the primary applications:</p>\n<ul>\n<li>Sybil-Resistant Governance in DAOs - Ensures one-person-one-vote systems in Decentralized Autonomous Organizations by verifying unique human identities, preventing manipulation through multiple accounts</li>\n<li>Fair Airdrop Distribution - Allows projects to distribute tokens or rewards only to verified human users, reducing bot exploitation and ensuring equitable allocation in crypto ecosystems</li>\n<li>Fraud Prevention in Marketplaces - Verifies human users in peer-to-peer marketplaces (e.g., NFT or e-commerce platforms), reducing scams and building trust while maintaining user anonymity</li>\n<li>Social Media and Content Platforms - Combats bots and fake accounts by requiring Proof of Humanity (PoH) for participation, enhancing authenticity in discussions, content creation, or reward systems</li>\n<li>Access to Verifiable Credentials - Enables users to prove qualifications (e.g., education, certifications, or creditworthiness) privately across platforms, useful for job markets, lending, or tokenized ecosystems</li>\n</ul>\n<p>Join my <a href=\"https://t.me/theweb3explorer\">Web3 Explorers Telegram group</a> for more crypto insights.</p>\n<img src=\"uploads/2025/humanity-protocol-research.jpg\">\n",
+				"content_text": "Imagine a world where you can prove you're a real person online without sharing your private info - like your name, address, or ID. [Humanity Protocol](https://www.humanity.org/) is a new kind of digital ID system that does precisely that. It uses a simple palm scan on your smartphone to create a unique, secure 'Human ID' that proves you're human, not a bot or a scammer, while keeping your personal details private.\n\nHumanity Protocol is a decentralized, privacy-focused digital identity verification system built on a layer-2 blockchain, primarily using zero-knowledge proofs (ZKPs) and palm recognition technology to establish Proof of Humanity (PoH).\n\nUsers scan their palm to create a unique 'Human ID,' a self-sovereign identity (SSI) that allows secure, private access to Web3 applications and services while maintaining control over their data. The protocol employs a Proof-of-Humanity consensus mechanism, ensuring Sybil resistance and enabling verifiable credentials for things like age, education, or financial identity.\n\nHumanity Protocol addresses several key problems in the digital and Web3 ecosystems:\n\n1. **Bot and Sybil Attacks** - Humanity Protocol verifies users as real humans using palm recognition and zero-knowledge proofs, preventing bots and duplicate identities from infiltrating platforms, which is critical for fair governance and airdrops\n2. **Privacy Loss in Identity Verification** - Traditional KYC processes often require sharing sensitive personal data, risking leaks or misuse. Humanity Protocol’s self-sovereign identity (SSI) model ensures users control their data, sharing only necessary credentials privately via ZKPs\n3. **Online Fraud and Trust Issues** - By providing a secure, verifiable Proof of Humanity (PoH), Humanity Protocol reduces fraud in digital interactions, enabling trusted access to services like DeFi, social platforms, or marketplaces without compromising user anonymity\n4. **Centralized Identity Control** - Centralized systems often lock users into proprietary identity frameworks. Humanity Protocol’s decentralized approach gives users ownership of their digital identity, usable across Web3 applications without reliance on a single authority\n5. **Accessibility and Inclusion** - Humanity Protocol tackles barriers to digital access by offering a low-cost, smartphone-based verification method (palm scanning), making it easier for underbanked or unverified populations to participate in Web3 and access services like financial tools or tokenized assets\n\nHumanity Protocol's decentralized identity verification system, leveraging palm recognition and zero-knowledge proofs (ZKPs), enables a range of use cases in Web3 and beyond. Here are some of the primary applications:\n\n- Sybil-Resistant Governance in DAOs - Ensures one-person-one-vote systems in Decentralized Autonomous Organizations by verifying unique human identities, preventing manipulation through multiple accounts\n- Fair Airdrop Distribution - Allows projects to distribute tokens or rewards only to verified human users, reducing bot exploitation and ensuring equitable allocation in crypto ecosystems\n- Fraud Prevention in Marketplaces - Verifies human users in peer-to-peer marketplaces (e.g., NFT or e-commerce platforms), reducing scams and building trust while maintaining user anonymity\n- Social Media and Content Platforms - Combats bots and fake accounts by requiring Proof of Humanity (PoH) for participation, enhancing authenticity in discussions, content creation, or reward systems\n- Access to Verifiable Credentials - Enables users to prove qualifications (e.g., education, certifications, or creditworthiness) privately across platforms, useful for job markets, lending, or tokenized ecosystems\n\nJoin my [Web3 Explorers Telegram group](https://t.me/theweb3explorer) for more crypto insights.\n\n<img src=\"uploads/2025/humanity-protocol-research.jpg\">\n",
+				"date_published": "2025-05-16T20:39:24+02:00",
+				"url": "https://petar.xyz/2025/05/16/humanity-protocol-prove-youre-human.html",
+				"tags": ["identity"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/04/30/satlayer-secure-the-future-earn.html",
+				"title": "SatLayer: Secure the Future, Earn Rewards",
+				"content_html": "<p>You own Bitcoin, the world’s most secure and valuable cryptocurrency, but it’s just sitting in your digital wallet, not doing much beyond holding value. What if there&rsquo;s a way to make your Bitcoin work for you - earning extra rewards, powering exciting new apps, and making the internet safer - without giving up control of your money?</p>\n<p>That&rsquo;s what <a href=\"https://satlayer.xyz/\">SatLayer</a> does. It is a Bitcoin restaking platform built on <a href=\"https://babylonlabs.io/\">Babylon Labs</a>’ protocol and designed to leverage BTC as the primary security collateral for decentralized applications and protocols.</p>\n<p>SatLayer operates as a set of smart contracts deployed on the Babylon Chain, enabling Bitcoin holders to stake or restake their BTC (or Bitcoin-based assets like WBTC) to secure Bitcoin Validated Services (BVSs). These decentralized applications utilize Bitcoin’s security through SatLayer, offering full Turing-complete programmability with minimal trust assumptions.</p>\n<p>SatLayer addresses several key challenges in the Bitcoin ecosystem:</p>\n<ol>\n<li>Underutilized Bitcoin Security - Bitcoin has immense economic security, but is primarily confined to store-of-value use cases. SatLayer enables BTC to serve as collateral for securing BVSs, extending its security to dApps and protocols beyond simple PoS chains</li>\n<li>Lack of Programmability - Bitcoin’s scripting language is not Turing-complete, limiting its ability to support complex smart contracts or DeFi applications. SatLayer provides a Turing-complete environment where developers can build programmable dApps backed by Bitcoin’s security</li>\n<li>Idle Bitcoin Capital - Many Bitcoin holders cannot earn yield on their assets without sacrificing custody or liquidity. SatLayer’s restaking mechanism allows holders to stake or restake Bitcoin (or Bitcoin-based assets like <a href=\"https://petar.xyz/2025/04/12/lombard-finance-unlocking-bitcoins-power.html\">LBTC</a>) to earn rewards from BVSs, making BTC a productive asset while maintaining security</li>\n<li>Fragmented DeFi - Bitcoin DeFi has been limited by trust assumptions and reliance on centralized solutions or sidechains. SatLayer offers a trust-minimized, modular security layer, enabling interoperable and decentralized Bitcoin-native DeFi ecosystems</li>\n<li>Scalability for Bitcoin-Backed Services - Traditional Bitcoin scaling solutions (e.g., <a href=\"https://lightning.network/\">Lightning Network</a>) focus on payments, not general-purpose dApps. SatLayer supports a wide range of Bitcoin Validated Services (BVSs), from rollups to oracles, by leveraging Bitcoin’s security in a scalable, flexible framework</li>\n</ol>\n<p>SatLayer’s use cases leverage its ability to extend Bitcoin’s security to decentralized applications (BVSs) through restaking on the Babylon Chain. Here are some of the primary use cases:</p>\n<ul>\n<li>Decentralized Oracles - SatLayer supports oracles that provide real-world data to Bitcoin-backed smart contracts, enabling use cases like price feeds for DeFi, prediction markets, or automated financial instruments</li>\n<li>Cross-Chain Interoperability - By integrating with projects like <a href=\"https://sui.io/\">Sui</a> and <a href=\"https://fiammalabs.io/\">Flamma</a>, SatLayer facilitates trust-minimized bridges and cross-chain interactions, allowing Bitcoin to secure applications across different blockchains</li>\n<li>Reward-Bearing Assets - Through partnerships with <a href=\"https://petar.xyz/2025/04/12/lombard-finance-unlocking-bitcoins-power.html\">Lombard Finance</a>, SatLayer supports assets like LBTC, which provide liquidity and staking rewards, enabling Bitcoin holders to participate in DeFi without sacrificing custody or liquidity</li>\n</ul>\n<p>Join my <a href=\"https://t.me/theweb3explorer\">Web3 Explorers Telegram group</a> for more crypto insights.</p>\n<img src=\"uploads/2025/satlayer-research.jpg\">\n",
+				"content_text": "You own Bitcoin, the world’s most secure and valuable cryptocurrency, but it’s just sitting in your digital wallet, not doing much beyond holding value. What if there's a way to make your Bitcoin work for you - earning extra rewards, powering exciting new apps, and making the internet safer - without giving up control of your money?\n\nThat's what [SatLayer](https://satlayer.xyz/) does. It is a Bitcoin restaking platform built on [Babylon Labs](https://babylonlabs.io/)’ protocol and designed to leverage BTC as the primary security collateral for decentralized applications and protocols.\n\nSatLayer operates as a set of smart contracts deployed on the Babylon Chain, enabling Bitcoin holders to stake or restake their BTC (or Bitcoin-based assets like WBTC) to secure Bitcoin Validated Services (BVSs). These decentralized applications utilize Bitcoin’s security through SatLayer, offering full Turing-complete programmability with minimal trust assumptions.\n\nSatLayer addresses several key challenges in the Bitcoin ecosystem:\n\n1. Underutilized Bitcoin Security - Bitcoin has immense economic security, but is primarily confined to store-of-value use cases. SatLayer enables BTC to serve as collateral for securing BVSs, extending its security to dApps and protocols beyond simple PoS chains\n2. Lack of Programmability - Bitcoin’s scripting language is not Turing-complete, limiting its ability to support complex smart contracts or DeFi applications. SatLayer provides a Turing-complete environment where developers can build programmable dApps backed by Bitcoin’s security\n3. Idle Bitcoin Capital - Many Bitcoin holders cannot earn yield on their assets without sacrificing custody or liquidity. SatLayer’s restaking mechanism allows holders to stake or restake Bitcoin (or Bitcoin-based assets like [LBTC](https://petar.xyz/2025/04/12/lombard-finance-unlocking-bitcoins-power.html)) to earn rewards from BVSs, making BTC a productive asset while maintaining security\n4. Fragmented DeFi - Bitcoin DeFi has been limited by trust assumptions and reliance on centralized solutions or sidechains. SatLayer offers a trust-minimized, modular security layer, enabling interoperable and decentralized Bitcoin-native DeFi ecosystems\n5. Scalability for Bitcoin-Backed Services - Traditional Bitcoin scaling solutions (e.g., [Lightning Network](https://lightning.network/)) focus on payments, not general-purpose dApps. SatLayer supports a wide range of Bitcoin Validated Services (BVSs), from rollups to oracles, by leveraging Bitcoin’s security in a scalable, flexible framework\n\nSatLayer’s use cases leverage its ability to extend Bitcoin’s security to decentralized applications (BVSs) through restaking on the Babylon Chain. Here are some of the primary use cases:\n\n- Decentralized Oracles - SatLayer supports oracles that provide real-world data to Bitcoin-backed smart contracts, enabling use cases like price feeds for DeFi, prediction markets, or automated financial instruments\n- Cross-Chain Interoperability - By integrating with projects like [Sui](https://sui.io/) and [Flamma](https://fiammalabs.io/), SatLayer facilitates trust-minimized bridges and cross-chain interactions, allowing Bitcoin to secure applications across different blockchains\n- Reward-Bearing Assets - Through partnerships with [Lombard Finance](https://petar.xyz/2025/04/12/lombard-finance-unlocking-bitcoins-power.html), SatLayer supports assets like LBTC, which provide liquidity and staking rewards, enabling Bitcoin holders to participate in DeFi without sacrificing custody or liquidity\n\nJoin my [Web3 Explorers Telegram group](https://t.me/theweb3explorer) for more crypto insights.\n\n<img src=\"uploads/2025/satlayer-research.jpg\">\n",
+				"date_published": "2025-04-30T16:35:22+02:00",
+				"url": "https://petar.xyz/2025/04/30/satlayer-secure-the-future-earn.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/04/15/billions-network-trust-the-web.html",
+				"title": "Billions Network: Trust the Web, Stay Private",
+				"content_html": "<p>How can you prove you&rsquo;re a real person online without sharing personal details like your face or ID? How can fake accounts, bots, and scams on the internet be stopped?</p>\n<p>Enter <a href=\"https://billions.network/\">Billions Network</a>. It&rsquo;s like a super-secure digital ID that works on your phone, keeping your privacy safe while making sure only real people and trusted AI are part of the conversation.</p>\n<p>Billions Network is a digital identity platform focused on enabling secure, privacy-first verification for both humans and AI. The platform is built to be mobile-first and is designed to create a trusted ecosystem where creators and agents can interact seamlessly, particularly in the context of a new internet of value.</p>\n<p>Billions Network addresses the growing problem of digital trust and identity verification in an AI-driven world. It tackles issues like:</p>\n<ol>\n<li>\n<p><strong>Fake Identities and Fraud</strong> - Prevents AI-generated spam, bot-driven scams, and identity fraud by verifying human and AI authenticity without compromising privacy</p>\n</li>\n<li>\n<p><strong>Privacy Concerns</strong> - Uses zero-knowledge proofs to enable secure verification without relying on invasive biometric data or centralized control</p>\n</li>\n<li>\n<p><strong>Bot Proliferation</strong> - Combats the overwhelming presence of bots (e.g., 70% of X.com&rsquo;s traffic being bot-driven) that distort online interactions and undermine trust</p>\n</li>\n</ol>\n<p>Billions Network&rsquo;s use cases revolve around its digital identity and verification platform. Key applications include:</p>\n<ul>\n<li>\n<p>Human Verification - Enabling platforms to confirm users are real people without collecting sensitive biometric data, reducing fake accounts and spam</p>\n</li>\n<li>\n<p>AI Authenticity - Verifying AI agents to ensure they are legitimate, preventing malicious bots from disrupting online ecosystems</p>\n</li>\n<li>\n<p>Creator Economy - Providing a trusted environment for creators to interact with platforms, agents, and audiences, ensuring fair incentives and authentic engagement</p>\n</li>\n<li>\n<p>Decentralized Governance - Supporting proof-of-personhood for fair voting or resource allocation in DAOs and blockchain networks</p>\n</li>\n<li>\n<p>Web3 and Internet of Value - Facilitating secure, privacy-first interactions in decentralized apps, NFT marketplaces, or tokenized ecosystems</p>\n</li>\n</ul>\n<p>Join my <a href=\"https://t.me/theweb3explorer\">Web3 Explorers Telegram group</a> for more crypto insights.</p>\n",
+				"content_text": "How can you prove you're a real person online without sharing personal details like your face or ID? How can fake accounts, bots, and scams on the internet be stopped?\n\nEnter [Billions Network](https://billions.network/). It's like a super-secure digital ID that works on your phone, keeping your privacy safe while making sure only real people and trusted AI are part of the conversation.\n\nBillions Network is a digital identity platform focused on enabling secure, privacy-first verification for both humans and AI. The platform is built to be mobile-first and is designed to create a trusted ecosystem where creators and agents can interact seamlessly, particularly in the context of a new internet of value.\n\nBillions Network addresses the growing problem of digital trust and identity verification in an AI-driven world. It tackles issues like:\n\n1. **Fake Identities and Fraud** - Prevents AI-generated spam, bot-driven scams, and identity fraud by verifying human and AI authenticity without compromising privacy\n\n2. **Privacy Concerns** - Uses zero-knowledge proofs to enable secure verification without relying on invasive biometric data or centralized control\n\n3. **Bot Proliferation** - Combats the overwhelming presence of bots (e.g., 70% of X.com's traffic being bot-driven) that distort online interactions and undermine trust\n\nBillions Network's use cases revolve around its digital identity and verification platform. Key applications include:\n\n- Human Verification - Enabling platforms to confirm users are real people without collecting sensitive biometric data, reducing fake accounts and spam\n\n- AI Authenticity - Verifying AI agents to ensure they are legitimate, preventing malicious bots from disrupting online ecosystems\n\n- Creator Economy - Providing a trusted environment for creators to interact with platforms, agents, and audiences, ensuring fair incentives and authentic engagement\n\n- Decentralized Governance - Supporting proof-of-personhood for fair voting or resource allocation in DAOs and blockchain networks\n\n- Web3 and Internet of Value - Facilitating secure, privacy-first interactions in decentralized apps, NFT marketplaces, or tokenized ecosystems\n\nJoin my [Web3 Explorers Telegram group](https://t.me/theweb3explorer) for more crypto insights.\n",
+				"date_published": "2025-04-15T21:06:26+02:00",
+				"url": "https://petar.xyz/2025/04/15/billions-network-trust-the-web.html",
+				"tags": ["identity"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/04/12/lombard-finance-unlocking-bitcoins-power.html",
+				"title": "Lombard Finance: Unlocking Bitcoin’s Power",
+				"content_html": "<p>Is there a way to make your money work harder without giving up control or flexibility?</p>\n<p><a href=\"https://www.lombard.finance/\">Lombard Finance</a> is a tool that lets people who own Bitcoin put it to use in exciting new ways. Normally, holding Bitcoin is like keeping cash in a safe: it’s safe but does not grow or help you out. Lombard lets you <em>stake</em> your Bitcoin to create a special version called <strong>LBTC</strong>, which is like a digital key that unlocks many possibilities.</p>\n<p>Lombard Finance addresses a key limitation in the Bitcoin ecosystem: the inability to earn yield or actively participate in decentralized finance (DeFi) without sacrificing liquidity or security. The primary problems it solves are the following:</p>\n<ol>\n<li>\n<p><strong>Idle Bitcoin Capital</strong> - Bitcoin, often held as a store of value, remains unproductive for many holders. Lombard enables users to stake their BTC and mint LBTC, a 1:1 backed liquid token, allowing them to earn staking rewards (via integration with <a href=\"https://babylonlabs.io/\">Babylon Labs</a>&rsquo;s protocol) while keeping their assets usable</p>\n</li>\n<li>\n<p><strong>Lack of DeFi Integration</strong> - Bitcoin has historically been isolated from DeFi ecosystems due to its design. LBTC bridges this gap by enabling Bitcoin holders to use their staked assets as collateral in DeFi applications - such as lending, borrowing, yield farming, and trading - across multiple blockchains like <a href=\"https://ethereum.org/\">Ethereum</a>, <a href=\"https://sui.io/\">Sui</a>, and <a href=\"https://www.bnbchain.org/\">BNB Chain</a></p>\n</li>\n<li>\n<p><strong>Liquidity Constraints</strong> - Traditional staking often locks up assets, reducing flexibility. Lombard’s liquid staking model ensures users can freely transfer, trade, or leverage LBTC in DeFi without losing access to their Bitcoin’s value while still earning yield</p>\n</li>\n<li>\n<p><strong>Limited Interoperability</strong> - Bitcoin’s blockchain lacks native support for cross-chain functionality. Lombard’s LBTC is designed to be omnichain, allowing seamless movement across supported networks, expanding Bitcoin’s utility beyond its native chain</p>\n</li>\n<li>\n<p><strong>Security &amp; Trust Barriers</strong> - Many Bitcoin holders avoid third-party platforms due to custody risks. Lombard mitigates this through a decentralized security framework, including the <a href=\"https://docs.lombard.finance/lombards-partners/lombards-security-consortium\">Lombard Security Consortium</a>, <a href=\"https://docs.lombard.finance/technical-documentation/protocol-architecture/cubesigner-key-management\">CubeSigner</a> for tamper-resistant key management, and Babylon Labs’s finality assurances, maintaining Bitcoin’s trustless ethos</p>\n</li>\n</ol>\n<p>Lombard Finance unlocks Bitcoin’s $1.8 trillion market cap for productive financial applications, making it a versatile asset in DeFi while preserving its core attributes of security and decentralization. Here are some of the primary use cases:</p>\n<ul>\n<li>Earning Yield on Bitcoin - Lombard allows Bitcoin holders to generate passive income without locking up their assets or relying on centralized platforms</li>\n<li>Collateral for Stablecoins or Derivatives - LBTC can be used as collateral to mint stablecoins or engage in derivatives markets, allowing users to hedge or speculate while retaining exposure to Bitcoin’s value</li>\n<li>Institutional and Retail Asset Management - Institutional investors and retail users can use LBTC to diversify their Bitcoin holdings into yield-generating strategies, enhancing portfolio efficiency without custodial risks</li>\n</ul>\n<p>Join my <a href=\"https://t.me/theweb3explorer\">Web3 Explorers Telegram group</a> for more crypto insights.</p>\n<img src=\"uploads/2025/lombard-research.jpg\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"content_text": "Is there a way to make your money work harder without giving up control or flexibility?\r\n\r\n[Lombard Finance](https://www.lombard.finance/) is a tool that lets people who own Bitcoin put it to use in exciting new ways. Normally, holding Bitcoin is like keeping cash in a safe: it’s safe but does not grow or help you out. Lombard lets you _stake_ your Bitcoin to create a special version called **LBTC**, which is like a digital key that unlocks many possibilities.\r\n\r\nLombard Finance addresses a key limitation in the Bitcoin ecosystem: the inability to earn yield or actively participate in decentralized finance (DeFi) without sacrificing liquidity or security. The primary problems it solves are the following:\r\n\r\n1. **Idle Bitcoin Capital** - Bitcoin, often held as a store of value, remains unproductive for many holders. Lombard enables users to stake their BTC and mint LBTC, a 1:1 backed liquid token, allowing them to earn staking rewards (via integration with [Babylon Labs](https://babylonlabs.io/)'s protocol) while keeping their assets usable\r\n\r\n2. **Lack of DeFi Integration** - Bitcoin has historically been isolated from DeFi ecosystems due to its design. LBTC bridges this gap by enabling Bitcoin holders to use their staked assets as collateral in DeFi applications - such as lending, borrowing, yield farming, and trading - across multiple blockchains like [Ethereum](https://ethereum.org/), [Sui](https://sui.io/), and [BNB Chain](https://www.bnbchain.org/)\r\n\r\n3. **Liquidity Constraints** - Traditional staking often locks up assets, reducing flexibility. Lombard’s liquid staking model ensures users can freely transfer, trade, or leverage LBTC in DeFi without losing access to their Bitcoin’s value while still earning yield\r\n\r\n4. **Limited Interoperability** - Bitcoin’s blockchain lacks native support for cross-chain functionality. Lombard’s LBTC is designed to be omnichain, allowing seamless movement across supported networks, expanding Bitcoin’s utility beyond its native chain\r\n\r\n5. **Security & Trust Barriers** - Many Bitcoin holders avoid third-party platforms due to custody risks. Lombard mitigates this through a decentralized security framework, including the [Lombard Security Consortium](https://docs.lombard.finance/lombards-partners/lombards-security-consortium), [CubeSigner](https://docs.lombard.finance/technical-documentation/protocol-architecture/cubesigner-key-management) for tamper-resistant key management, and Babylon Labs’s finality assurances, maintaining Bitcoin’s trustless ethos\r\n\r\nLombard Finance unlocks Bitcoin’s $1.8 trillion market cap for productive financial applications, making it a versatile asset in DeFi while preserving its core attributes of security and decentralization. Here are some of the primary use cases:\r\n\r\n- Earning Yield on Bitcoin - Lombard allows Bitcoin holders to generate passive income without locking up their assets or relying on centralized platforms\r\n- Collateral for Stablecoins or Derivatives - LBTC can be used as collateral to mint stablecoins or engage in derivatives markets, allowing users to hedge or speculate while retaining exposure to Bitcoin’s value\r\n- Institutional and Retail Asset Management - Institutional investors and retail users can use LBTC to diversify their Bitcoin holdings into yield-generating strategies, enhancing portfolio efficiency without custodial risks\r\n\r\nJoin my [Web3 Explorers Telegram group](https://t.me/theweb3explorer) for more crypto insights.\n\n<img src=\"uploads/2025/lombard-research.jpg\" width=\"600\" height=\"337\" alt=\"\">\n",
+				"date_published": "2025-04-12T21:54:58+02:00",
+				"url": "https://petar.xyz/2025/04/12/lombard-finance-unlocking-bitcoins-power.html",
+				"tags": ["bitcoin"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/04/11/nostr-title-test.html",
+				"title": "Nostr title test",
+				"content_html": "<p>Nostr body test</p>\n",
+				"content_text": "Nostr body test\n",
+				"date_published": "2025-04-11T21:35:12+02:00",
+				"url": "https://petar.xyz/2025/04/11/nostr-title-test.html",
+				"tags": ["test"]
+			},
+			{
+				"id": "http://petar.micro.blog/2025/04/11/test-title.html",
+				"title": "Test title",
+				"content_html": "<p>Test body</p>\n",
+				"content_text": "Test body\n",
+				"date_published": "2025-04-11T20:06:39+02:00",
+				"url": "https://petar.xyz/2025/04/11/test-title.html",
+				"tags": ["test"]
+			}
+	]
+}
